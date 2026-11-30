@@ -91,7 +91,7 @@
   width: var(--sp-4);
   height: var(--sp-4);
 }
-/* the open row. Forced colours (B4, phase 9) keep only the chevron's turn: the icon's and name's colours go. A row
+/* the open row. Forced colours keep only the chevron's turn: the icon's and name's colours go. A row
    sliding shut (data-shut, footer.js) is still open until it's down, but looks shut from the tap; :where() keeps the
    tiles' own rules (below) as strong as before */
 .fc-sec[open]:where(:not([data-shut])) > .fc-tile .icon-tile {
@@ -892,7 +892,7 @@ a.fc-cl:hover {
     .fc-tile-chev {
       display: none;
     }
-    /* the picked tile. Forced colours (B4, phase 9) lose its border colour and fills: it needs a cue of its own */
+    /* the picked tile. Forced colours lose its border colour and fills: it needs a cue of its own */
     .fc-sec[open] > .fc-tile,
     .fc-deck:not(:has(> .fc-sec[open])) > .fc-sec:first-of-type > .fc-tile {
       border: 2px solid var(--c-accent-text);
@@ -945,8 +945,7 @@ a.fc-cl:hover {
 }
 
 /* tablet: as desktop, stacked: the map, then the panel, then the tile row along the bottom (five even columns, no
-   sideways scroll). The panels differ in height, so the tile row moves when another is picked (owner, November 16,
-   2026) */
+   sideways scroll). The panels differ in height, so the tile row moves when another is picked */
 @media (--tablet) {
   @supports selector(::details-content) {
     .fc-deck {

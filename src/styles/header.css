@@ -20,7 +20,7 @@
    browser without scroll-driven animations keeps the plain border (the animation-range test leaves out ones with
    partial support). Nothing moves, so less motion leaves it be: motion.css's short duration is spread over the
    scroll range. Not with more contrast or forced colours, where the line is an edge the visitor asked for
-   (tokens.css, L8): they keep the border too. */
+   (tokens.css): they keep the border too. */
 @supports (animation-timeline: scroll()) and (animation-range: 0% 100%) {
   @media (prefers-contrast: no-preference) {
     .site-header {

@@ -79,7 +79,7 @@ html:not(.js) .picker-prev {
 }
 .feat > :last-child {
   min-width: 0;
-} /* the words beside the number tile wrap inside the card (B20) */
+} /* the words beside the number tile wrap inside the card */
 .feat-t {
   display: block;
   font-weight: 600;

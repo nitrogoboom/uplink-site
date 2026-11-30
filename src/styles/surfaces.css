@@ -68,7 +68,7 @@
 /* a narrow column (one card a row): the body is the title's column (container-type, as in layout.css), so its --fit
    measures the words' width, not the card's, which the card's and the body's padding make 3rem wider: with a big
    default font a long word ("Cybersecurity") would split. Wider columns measure the card, as before: a narrow desktop
-   column at zoom would otherwise shrink the title on screen (review C1) */
+   column at zoom would otherwise shrink the title on screen */
 @container column (--col-narrow) {
   .card-body {
     container-type: inline-size;
@@ -82,7 +82,7 @@
   text-transform: uppercase;
   line-height: var(--lh-title);
 }
-/* a card that is one link (review M3): its title is a heading holding the link, and the link's ::after covers the
+/* a card that is one link: its title is a heading holding the link, and the link's ::after covers the
    whole card, border included, so a click anywhere opens it and the focus ring goes round the card as before. The
    heading looks like the old title: upright, no balancing or hyphens (base.css gives headings those) */
 :is(h2, h3).card-title {
@@ -139,7 +139,7 @@
    is left). Chip, name and client share one left edge; the client sits close under the name (docs/design.md R4).
    Under 18rem (a phone with a big default font or zoom) a row leaves the words no room: the card stacks as in wider
    columns. The name is a step smaller only under 28rem: wider (a desktop window at 200% zoom) it keeps the tablet's
-   size, so zooming in never makes it smaller on screen (review C1) */
+   size, so zooming in never makes it smaller on screen */
 @container column (--col-narrow) and (--col-not-tiny) {
   .card--project {
     display: grid;

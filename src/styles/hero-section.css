@@ -22,7 +22,7 @@
   .hero {
     --c-line: var(--c-edge);
   }
-} /* its lines as everywhere else (tokens.css, L8) */
+} /* its lines as everywhere else (tokens.css) */
 .hero::before {
   content: '';
   position: absolute;

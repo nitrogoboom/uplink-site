@@ -188,7 +188,7 @@
    that only fades and scales with it, so the big blur is drawn once, not on every frame of the lift. */
 @media (hover: hover) and (--tablet-up) {
   /* clipped as well as moved out: no sliver of it shows at the tile's foot, whatever the rounding (200% zoom). A clip,
-     not visibility: hidden, so "View service" stays in the link's name for a screen reader (M10) */
+     not visibility: hidden, so "View service" stays in the link's name for a screen reader */
   .svc-go {
     position: absolute;
     inset: auto 0 0;
@@ -486,7 +486,7 @@
 
 /* desktop (>= 1100 wide and >= 700 tall, any shape): three tall cards beside a column of three short tiles (the last is
    All services). The cards take only the room their drawing and words need, never the whole screen: the fold centres
-   them (fold.css), with the band showing above and below (owner, November 11, 2026, restating November 10). */
+   them (fold.css), with the band showing above and below. */
 @media (--fold) {
   .svc-menu {
     gap: var(--sp-5);
@@ -500,11 +500,11 @@
   .svc-small {
     grid-column: 4;
   }
-  /* a tall 4:5 drawing box at most, so the cards stand like a game menu's, not square (owner, November 10, 2026). On a
+  /* a tall 4:5 drawing box at most, so the cards stand like a game menu's, not square. On a
      short screen it is capped so the section fits one screen with the band showing: 24rem is the card's words and bar
      and the heading (about 20rem) plus room to breathe. Never under 6rem; words that need more grow the section.
      The cap has to be tied to the screen: a box can only take "the height its words leave" inside a parent that is
-     screen-tall, and the cards must not be (owner, November 11, 2026). On paper print.css clears --fold-inner, so
+     screen-tall, and the cards must not be. On paper print.css clears --fold-inner, so
      the cap falls away. */
   .svc-big .svc-art {
     aspect-ratio: 4 / 5;
@@ -540,7 +540,7 @@
   }
   /* on a touch screen (no hover: a touch laptop, a tablet in desktop mode) the bar would show all the time, under
      every tile's words, and push the section past one screen. The whole tile is the link, so the bar goes from
-     sight; "View service" stays in the link's name (M10). */
+     sight; "View service" stays in the link's name. */
   @media (hover: none) {
     .svc-go {
       position: absolute;

@@ -219,7 +219,7 @@ function openDialog(id, opener) {
 
 /** @type {HTMLDialogElement[]} */ ($$('dialog')).forEach((dlg) => {
   // click on the dimmed backdrop closes; not the second click of a double-click (or a quick second tap) on what
-  // opened it, which lands on the backdrop of the pop-up the first click opened (review B12). The browser's own light
+  // opened it, which lands on the backdrop of the pop-up the first click opened. The browser's own light
   // dismiss (closedby="any") can't tell the two apart, so it's off once this script runs.
   dlg.setAttribute('closedby', 'closerequest');
   let downOnBackdrop = false;
@@ -241,7 +241,7 @@ function openDialog(id, opener) {
   });
 });
 
-// No aria-haspopup="dialog" on what opens a pop-up (review J8): on Windows any aria-haspopup makes a button or link a
+// No aria-haspopup="dialog" on what opens a pop-up: on Windows any aria-haspopup makes a button or link a
 // menu button to screen readers, VoiceOver doesn't announce it, and the WAI-ARIA APG modal dialog pattern doesn't use
 // it. The pop-up names itself as it opens and takes focus.
 
@@ -306,8 +306,7 @@ reduceMotion.addEventListener('change', showHold);
 // html[data-theme] is "light" or "dark"; theme-light.css holds the light colours. Base.astro's head script sets it
 // before the page paints, from the saved choice or the device's setting; this keeps it right after that: a choice in
 // Settings applies at once and is saved, System follows the device when it changes (prefers-color-scheme), another
-// tab's choice arrives by the storage event, and a page restored from the back/forward cache re-reads it (review
-// J12). Without script the page stays dark. Drawings follow by CSS; theme.ev's 'change' is for parts a script drew
+// tab's choice arrives by the storage event, and a page restored from the back/forward cache re-reads it. Without script the page stays dark. Drawings follow by CSS; theme.ev's 'change' is for parts a script drew
 // in one colour (home.js's hero captions).
 const THEME_KEY = 'uplink.theme';
 const THEMES = ['system', 'light', 'dark'];
@@ -395,7 +394,7 @@ applyMotion();
 
   // The field's error text is linked only while the field is invalid, so a
   // screen reader does not read it out on an empty, untouched field. Only the
-  // error's id comes and goes: a hint the field is described by stays (review J9).
+  // error's id comes and goes: a hint the field is described by stays.
   const linkError = (/** @type {Field} */ el, /** @type {boolean} */ on) => {
     const err = $('.field-error', /** @type {HTMLElement} */ (el.parentElement));
     if (!err || !err.id) return;
@@ -524,7 +523,7 @@ function whenOnScreen(el, onChange) {
 // The drawings' moving dashes (data along a cable, the footer map's routes). A CSS animation of stroke-dashoffset
 // can't be handed to the graphics chip, and while one runs the browser does a full frame of page work 60 times a
 // second, steps() or not: the hero's seven took 28% of a slowed phone's main thread, a timer moving them at the same
-// pace 6% (measured November 17, 2026). So one timer keeps the beat for every drawing: it counts up, and writes the
+// pace 6% (measured). So one timer keeps the beat for every drawing: it counts up, and writes the
 // count to --dash on each line registered here; the drawing's own CSS turns the count into that line's offset
 // (stroke-dashoffset: calc(var(--dash, 0) * -2px)). The count wraps at 360, so a step times 360 must be a whole
 // number of the line's dash periods, or the dashes jump once a minute.

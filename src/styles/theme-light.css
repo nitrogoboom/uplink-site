@@ -78,8 +78,7 @@
       inset 0 1px 0 rgb(255 255 255 / 0.9), 0 1px 1px hsl(215deg 40% 30% / 0.05), 0 2px 4px hsl(215deg 40% 30% / 0.05),
       0 6px 14px -4px hsl(215deg 40% 30% / 0.08);
     /* the card in front (Home services, phone): the dark theme's falloff was a grey ring here, darkest along the
-       card's top, washing over the cards beside it, and banded, its long faint edge fading in steps (owner, November
-       16, 2026). Here it is light from above: five faint navy layers, each about twice the last, all pulled in
+       card's top, washing over the cards beside it, and banded, its long faint edge fading in steps. Here it is light from above: five faint navy layers, each about twice the last, all pulled in
        (negative spread) so they fall below the card, not around it, and short, so the fade is too steep to step.
        Reach: about 30px down, none up */
     --shadow-front:
@@ -106,7 +105,7 @@
     box-shadow: var(--shadow-card);
   }
   /* A hovered card keeps its own fill. --c-surface-2 is a see-through navy wash: in dark mode it lightens a card
-     (lifts it), but here it greyed the card below the ground it sits on, as if it sank (owner, November 9, 2026).
+     (lifts it), but here it greyed the card below the ground it sits on, as if it sank.
      The lift, the border and the shadow show the hover */
   @media (hover: hover) {
     :root[data-theme='light'] :is(.card, .fc-sec:not([open]) > .fc-tile):hover,
@@ -124,7 +123,7 @@
     background: rgb(255 255 255 / 0.2);
   }
 
-  /* not in forced colours (Windows contrast themes): there the system colours mark the chosen one (B4), and these
+  /* not in forced colours (Windows contrast themes): there the system colours mark the chosen one, and these
      rules would outrank them */
   @media (forced-colors: none) {
     /* A mark that says "chosen" or "you are here" is drawn in amber ink, as the open footer tile already is: bright amber

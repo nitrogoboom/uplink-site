@@ -1,6 +1,5 @@
 // /llms.txt (llmstxt.org): what the site is and where its pages are, as Markdown, for an AI tool reading the site on
-// someone's behalf. PageSpeed's "Agentic Browsing" group asks for a title, a link and more than a line (owner,
-// November 17, 2026). Built from what the pages are built from, so it can't drift: the name and summary are the
+// someone's behalf. PageSpeed's "Agentic Browsing" group asks for a title, a link and more than a line. Built from what the pages are built from, so it can't drift: the name and summary are the
 // business's (ui.yaml, home.yaml), and each line is a page's own name and description. The headings are the pages'
 // names too, but "Optional", which the format gives a meaning: what a reader short of room may skip.
 // The draft's noindex header covers this file as it does every other (public/_headers).

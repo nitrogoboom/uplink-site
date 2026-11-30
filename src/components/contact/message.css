@@ -137,7 +137,7 @@
 .queue-ring-label .label {
   max-width: 10em;
 } /* wraps under the number, inside the ring */
-/* the number sized to the ring, on one line: inside the stroke at any width and with wider text spacing (B19, B7) */
+/* the number sized to the ring, on one line: inside the stroke at any width and with wider text spacing */
 .queue-ring .stat-val {
   font-size: min(var(--fs-7), 22cqi);
   white-space: nowrap;

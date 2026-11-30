@@ -2,7 +2,7 @@
    holds only the desktop fold. ---*/
 /* desktop (>= 1100 wide and >= 700 tall, any shape): sized as Services ("What we run", services.css). The cards take
    the room their drawing and words need, not the whole screen: the fold centres them, with the band showing above and
-   below (owner, November 10, 2026). The drawing box is Services' tall 4:5 one, capped on a short screen so the row
+   below. The drawing box is Services' tall 4:5 one, capped on a short screen so the row
    stands as tall as the Services row: Services' 24rem less the 6rem more words its cards hold than a project card.
    Never under 6rem; words that need more grow the section. */
 @media (--fold) {

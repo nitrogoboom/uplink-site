@@ -36,7 +36,7 @@
   descent-override: 30.08%;
   line-gap-override: 0%;
 }
-/* Roboto (Android), measured the same way (fontTools, Roboto 400 and 700 from Google Fonts, November 7, 2026) and
+/* Roboto (Android), measured the same way (fontTools, Roboto 400 and 700 from Google Fonts) and
    checked in Chromium: the site's copy wraps to the same lines and runs within 0.3% of Barlow's width */
 @font-face {
   font-family: 'Barlow Fallback Roboto';

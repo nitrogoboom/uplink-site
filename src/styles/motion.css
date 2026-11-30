@@ -1,5 +1,5 @@
 /*--- Motion preferences, last in the cascade: with less motion asked for, every animation and transition
-   near-instant. No page-to-page crossfade: a click shows the next page as soon as it's ready (owner, 10 Nov 2026). ---*/
+   near-instant. No page-to-page crossfade: a click shows the next page as soon as it's ready. ---*/
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

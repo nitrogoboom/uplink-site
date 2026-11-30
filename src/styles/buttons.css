@@ -176,7 +176,7 @@
   background: currentColor;
   clip-path: polygon(15% 0, 100% 50%, 15% 100%);
 }
-/* forced colours paint the play triangle's fill away, leaving an empty button (B4): it keeps the button's text colour,
+/* forced colours paint the play triangle's fill away, leaving an empty button: it keeps the button's text colour,
    ButtonText outside the drawings and its own colour inside one (.stage keeps its colours: surfaces.css) */
 @media (forced-colors: active) {
   .hold[aria-pressed='true'] .hold-icon {

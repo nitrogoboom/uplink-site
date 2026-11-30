@@ -13,7 +13,7 @@
   grid-template-columns: minmax(0, 1fr);
   gap: var(--sp-2);
   min-width: 0;
-} /* one column no wider than the player: the dots row can't widen the page (B13) */
+} /* one column no wider than the player: the dots row can't widen the page */
 .grow-stage {
   position: relative;
   width: 100%;
@@ -174,7 +174,7 @@
   border-radius: var(--r-2);
   background: none;
 }
-/* under 360px the arrows and six dots (312px) are wider than the player: dots 24px wide, still a 24px target (B13) */
+/* under 360px the arrows and six dots (312px) are wider than the player: dots 24px wide, still a 24px target */
 @media (width < 22.5em) {
   .grow-dot {
     padding-inline: var(--sp-2);
@@ -191,7 +191,7 @@
     opacity: 1;
   }
 }
-/* forced colours (Windows contrast themes) paint the pips' fills away (B4): the shared rule (shared-blocks.css) draws
+/* forced colours (Windows contrast themes) paint the pips' fills away: the shared rule (shared-blocks.css) draws
    the open one long in Highlight and the rest in GrayText; the ones already built in CanvasText */
 @media (forced-colors: active) {
   .grow-dot.is-done .pip {
@@ -387,8 +387,8 @@
     column-gap: var(--sp-5);
   }
 }
-/* phones and tablets: the square picture no taller than the screen under the header (a phone on its side: 390px tall,
-   L9), centred; never under --grow-stage-min, so big zoom keeps a picture to read */
+/* phones and tablets: the square picture no taller than the screen under the header (a phone on its side: 390px tall),
+   centred; never under --grow-stage-min, so big zoom keeps a picture to read */
 @media (--below-desktop) {
   .grow-stage {
     justify-self: center;
@@ -401,8 +401,7 @@
 }
 
 /* desktop: on the left the heading and the steps as a growth line, on the right the picture. The block takes the room
-   it needs and the fold centres it, with the page showing above and below, as What we run and Our work (owner,
-   November 10, 2026). The heading and the line sit centred against the picture (the 1fr rows above and below take
+   it needs and the fold centres it, with the page showing above and below, as What we run and Our work. The heading and the line sit centred against the picture (the 1fr rows above and below take
    the rest). The two are one block, centred: extra width goes to the margins, never to the text (docs/design.md). */
 @media (--desktop) {
   .grow {
@@ -591,7 +590,7 @@
   .grow-item.is-timing.is-waiting::after {
     animation-play-state: paused;
   } /* off screen or paused, as the step's clock holds */
-  /* forced colours (B4): the markers and the line in system colours, the open marker Highlight */
+  /* forced colours: the markers and the line in system colours, the open marker Highlight */
   @media (forced-colors: active) {
     .grow-mark {
       border-color: GrayText;

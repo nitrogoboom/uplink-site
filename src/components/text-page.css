@@ -36,7 +36,7 @@
 }
 /* tables fit the column at any text size (200% on a phone included): fixed columns, long words wrap. A word of 12
    letters or more breaks at a syllable (a shorter one isn't hyphenated: browsers hyphenate any word that ends a line,
-   needed or not). Phones: a step smaller, so a column holds a whole word ("unsubscribe" at 320, B20) */
+   needed or not). Phones: a step smaller, so a column holds a whole word ("unsubscribe" at 320) */
 .text-page .prose table {
   width: 100%;
   table-layout: fixed;

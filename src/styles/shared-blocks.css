@@ -162,7 +162,7 @@
     transition: none;
   }
 }
-/* forced colours (Windows contrast themes) paint the fills away and the dots vanish (B4): they opt out and take the
+/* forced colours (Windows contrast themes) paint the fills away and the dots vanish: they opt out and take the
    theme's colours, the current one long in Highlight, the rest GrayText */
 @media (forced-colors: active) {
   .pip {
@@ -205,7 +205,7 @@
   line-height: var(--lh-tight);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-} /* --fs-7, but never wider than its tile, and never split ("3,40 / 0", B20): the widest, "12 min", is 2.5em, so up to 38cqi. No bigger share of the tile: a tile narrows at zoom, and the number must still grow on screen (review C1) */
+} /* --fs-7, but never wider than its tile, and never split ("3,40 / 0"): the widest, "12 min", is 2.5em, so up to 38cqi. No bigger share of the tile: a tile narrows at zoom, and the number must still grow on screen */
 
 /* FAQ */
 .faq {

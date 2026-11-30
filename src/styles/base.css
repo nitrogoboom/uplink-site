@@ -62,7 +62,7 @@ h4 {
   line-height: var(--lh-display);
   text-wrap: balance;
 }
-/* sized to their column as well as the screen (review B18): a heading with a long word (class fit, set at build time
+/* sized to their column as well as the screen: a heading with a long word (class fit, set at build time
    by lib/fit.js) shrinks to fit its column instead of splitting; the rest keep their size step unless the text is big
    and the column narrow. Hyphens are the backup for a word longer than that allows for: only words of 14 letters or
    more, since browsers hyphenate any word that ends a line, needed or not */
@@ -140,7 +140,7 @@ a:hover {
    animation on the site is part of an inline SVG (hero, hero captions, Grow, the footer map). Anything else that
    animates is the page answering the visitor (a dialog, a toast or a footer panel coming in, the phone services row
    following a swipe) and keeps running: held on its first frame, a pop-up would stay invisible and a toast would never
-   leave (review B1). A new decorative loop outside an SVG must be added here.
+   leave. A new decorative loop outside an SVG must be added here.
    !important because the inline drawings' own \3c style> comes later. */
 .is-idle,
 .is-idle *,

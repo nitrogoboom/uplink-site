@@ -53,7 +53,7 @@
 .bn[aria-current] svg {
   color: var(--c-accent-text);
 }
-/* forced colours paint its fill away and leave an amber icon that ignores the theme (B4): the current tab is filled
+/* forced colours paint its fill away and leave an amber icon that ignores the theme: the current tab is filled
    with Highlight, as the header tab's bar (header.css) */
 @media (forced-colors: active) {
   .bn[aria-current] {
@@ -81,7 +81,7 @@
   .botnav {
     display: block;
   }
-  /* the tab words a step under the 14px labels elsewhere (owner, November 11, 2026: 0.1em smaller, in em) */
+  /* the tab words a step under the 14px labels elsewhere (0.1em smaller, in em) */
   .bn {
     font-size: 0.775em;
   }
@@ -141,7 +141,7 @@
   }
 }
 /* under 20em (a 390px phone at 200% text, or a 24px default font): the header needs about 297px and the tab bar
-   about 281px, against 195px of room (owner, November 11, 2026: support it). The header keeps its height (one-screen
+   about 281px, against 195px of room. The header keeps its height (one-screen
    sections count on it), so it slims instead of wrapping: the mark alone (the link keeps its aria-label), 36px
    buttons (above WCAG 2.5.8's 24px). The tabs keep their icons; their words stay for screen readers. */
 @media (--tiny) {

@@ -489,7 +489,7 @@
    Text on the left; the office over the news cards on the right; the hero one screen tall. Sizes follow the
    screen, not steps: the text column is 42% of the row up to 34rem; the office column is as wide as the drawing
    at the height the news cards leave it, so the spare width falls at the two edges, not as a hole between the
-   text and the office, and the news cards run exactly as wide as the office (owner, November 10, 2026). On a
+   text and the office, and the news cards run exactly as wide as the office. On a
    tall, near-square window the hero stops at --hero-max (tokens.css) and centres in the screen. */
 @media (--wide) and (height >= 35em) and (orientation: landscape) {
   .hero.fold {
@@ -580,7 +580,7 @@
   }
 
   /* ---- 3. ultrawide (32:9): news in a column beside the office, which takes the hero's full height. A maximised
-     21:9 browser (3440 x 1305, about 2.6:1) keeps the news under the office (owner, November 10, 2026); a
+     21:9 browser (3440 x 1305, about 2.6:1) keeps the news under the office; a
      maximised 32:9 one is about 3.9:1, so this starts between the two. */
   @media (aspect-ratio >= 16 / 5) {
     .hero-grid {

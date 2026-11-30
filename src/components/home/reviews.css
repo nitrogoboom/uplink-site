@@ -128,7 +128,7 @@
 /* desktop, one screen: the reviews and the check-up card (Proof.astro) fit one screen from the fit floor (1280 x 720)
    up, on the fold scale (tokens.css; spec #183): the fold's top and bottom are step 3 (Home's --fold-pad), the heading
    gap and the two big cards' padding step 2, the reviews' gaps and padding step 1. The check-up card sits step 2 plus
-   step 1 from the reviews, so it reads as its own block (owner, November 10, 2026). Below the fit floor it may
+   step 1 from the reviews, so it reads as its own block. Below the fit floor it may
    scroll. */
 @media (--fold) {
   #reviews .section-head {
@@ -147,7 +147,7 @@
     margin-top: calc(var(--fold-space-2) + var(--fold-space-1));
   }
   /* the big review in one row: the quote mark, the quote, then who said it, so the reviews and the check-up card fit
-     one laptop screen (owner, November 18, 2026: make it fit). Stacked, it was 304px tall at 1440 x 900 */
+     one laptop screen. Stacked, it was 304px tall at 1440 x 900 */
   .rev--big .rev-fig {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
