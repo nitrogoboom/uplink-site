@@ -1,0 +1,49 @@
+{
+  "order": 9,
+  "title": "Workflow automation",
+  "chip": "Build",
+  "tag": "Project",
+  "image": "automation",
+  "icon": "gear",
+  "home": "small",
+  "alt": "A request runs into an automation block and comes out as finished, filed work",
+  "lead": "The repeat tasks your team does by hand, like copying form entries, filing and follow-ups, handled by tools you already pay for.",
+  "card": "Repeat tasks handled by the tools you already pay for.",
+  "features": [
+    {
+      "title": "Forms to files",
+      "detail": "Requests land in the right list or folder"
+    },
+    {
+      "title": "Approvals",
+      "detail": "Time off, purchases and sign-offs in a few clicks"
+    },
+    {
+      "title": "Follow-ups",
+      "detail": "Reminders and replies sent on time"
+    }
+  ],
+  "bestFor": "Teams that copy and paste between the same apps every day",
+  "page": {
+    "heading": "Less copy and paste",
+    "body": [
+      "Most offices have a few jobs that eat an hour a day: typing form entries into a spreadsheet, filing attachments, chasing approvals. We find them with you first.",
+      "Then we build the steps in Power Automate or Google Workspace's own tools, inside the accounts you already have, so there is no new system to learn.",
+      "Each workflow is written down: what starts it, what it does and who to call if it stops. We watch them, and fix them when an app changes."
+    ],
+    "faq": [
+      {
+        "q": "Do we need new software?",
+        "a": "Usually not. Microsoft 365 and Google Workspace include automation tools, and most jobs fit inside them."
+      },
+      {
+        "q": "What if a workflow breaks?",
+        "a": "We get an alert when one fails, and we fix it, as we would a broken laptop."
+      },
+      {
+        "q": "Which jobs are worth automating?",
+        "a": "The ones done the same way, often. We start with the one that saves the most time, then add others."
+      }
+    ]
+  }
+}

@@ -1,10 +1,11 @@
 {
-  "order": 3,
+  "order": 6,
   "title": "Cloud workspace",
   "chip": "Build",
   "tag": "Project",
   "image": "cloud",
   "icon": "cloud",
+  "home": "big",
   "alt": "Server, laptop and phone syncing to a cloud workspace hub",
   "lead": "Microsoft 365 or Google Workspace: email, files and meetings set up properly, licensed right, and backed up.",
   "card": "Microsoft 365 or Google Workspace, set up properly and licensed right.",

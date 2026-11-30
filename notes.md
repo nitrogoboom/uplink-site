@@ -14,6 +14,7 @@ Content:
 
 - [ ] Home has two descriptions that differ: the page's ("Outsourced IT…", `description` in `src/content/en/copy/home.yaml`) and the business one ("Managed IT…", `business`). Decide when the real copy is written.
 - [ ] All pages: where the same text comes from two content entries (such as a separate phone line), merge them into one, as Home's hero lead (PR #160, `t.lead` only) (owner, November 10, 2026).
+- [ ] Copy to confirm: the two new services, AI assistants and Workflow automation (`ai.json`, `automation.json`: every line is a draft), and the hero list's label (now "Services"; "Your monthly plan" and "Always on" were turned down).
 - [ ] Copy to confirm: VoIP wording, `gen_backup.py`'s "a separate, locked site", `gen_network.py`'s VOIP PHONES label, Grow's six tags, the "Windows 10" hero card.
 - [ ] Home "What clients say" (`Reviews.astro`): sample reviews in `src/content/en/reviews.json`. With the real Google reviews: their fields (photo, "2 months ago", rating shown per card if they vary), a score and count beside the stars, "Read reviews on Google" (now `/soon`) to the Google profile, quotes that don't retell "Our work", drop the "Sample reviews" line. Maybe fold the check-up band into this section (`.fold-foot`, as About Team).
 - [ ] Home "Our work" row is a placeholder until its real section is decided (`src/components/home/Work.astro`).

@@ -1,10 +1,11 @@
 {
-  "order": 4,
+  "order": 7,
   "title": "Networks & Wi-Fi",
   "chip": "Build",
   "tag": "Project",
   "image": "network",
   "icon": "signal",
+  "home": "big",
   "alt": "Server rack with firewall, cabling to desks and a Wi-Fi access point",
   "lead": "Fast, secure networks with firewalls and Wi-Fi that reach every corner of the office.",
   "card": "Firewalls and Wi-Fi that reach every corner of the office.",

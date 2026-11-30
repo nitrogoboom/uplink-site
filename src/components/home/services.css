@@ -90,6 +90,9 @@
 }
 /* the title fits its column as a heading does (base.css): class fit (lib/fit.js) for a long word ("Cybersecurity" at
    200% zoom), --fit-short for the rest. A word still too long breaks rather than being cut */
+.svc-nobr {
+  white-space: nowrap;
+}
 .svc-title:not(.fit, .fit-loose) {
   --fit: var(--fit-short);
 }

@@ -1,11 +1,11 @@
 {
-  "order": 6,
+  "order": 3,
   "title": "Backup & recovery",
   "chip": "Protect",
   "tag": "Always on",
   "image": "backup",
   "icon": "stack",
-  "featured": true,
+  "home": "plan",
   "alt": "Backup drives with a restore loop and an offsite copy",
   "lead": "Copies of your data kept safe offsite, and tested so a restore actually works when you need it.",
   "card": "Offsite copies, tested every quarter so a restore works.",

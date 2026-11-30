@@ -11,6 +11,7 @@ export const ICONS = {
   close: { d: '<path d="M3 3l10 10M13 3L3 13"/>', box: '0 0 16 16', sw: 2, join: false },
   mark: { d: '<path d="M5 14l7-7 7 7"/><path d="M8.5 19l3.5-3.5 3.5 3.5"/>', sw: 2.6 },
   spot: { d: '<path d="M12 3l4 9-4 9-4-9z"/>', sw: 2, cap: false }, // the footer map's marker, in its label
+  spark: { d: '<path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>', sw: 1.8 }, // AI assistants
   gear: {
     d: '<path d="M10 4.7l.6-2.6h2.8l.6 2.6 1.8.7 2.2-1.4 2 2-1.4 2.2.7 1.8 2.6.6v2.8l-2.6.6-.7 1.8 1.4 2.2-2 2-2.2-1.4-1.8.7-.6 2.6h-2.8l-.6-2.6-1.8-.7-2.2 1.4-2-2 1.4-2.2-.7-1.8-2.6-.6v-2.8l2.6-.6.7-1.8-1.4-2.2 2-2 2.2 1.4z"/><circle cx="12" cy="12" r="3"/>',
   },

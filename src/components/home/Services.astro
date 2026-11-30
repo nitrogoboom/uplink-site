@@ -1,7 +1,7 @@
 ---
-// HOME · 2. Services, laid out like a game-mode menu: the three featured services are tall cards, then SLOTS short
-// tiles; the last short tile is always "All services", a link to the Services page. The first service that isn't
-// featured (Cloud workspace) is in the hero's menu instead (Hero.astro), so the short tiles start after it. Phones get
+// HOME · 2. Services, laid out like a game-mode menu: three tall cards (`home: "big"`), then two short tiles
+// (`home: "small"`) and "All services", a link to the Services page. The monthly plan's services are the hero's menu
+// instead (Hero.astro), so none shows twice. Phones get
 // the same cards in one swipe row (home.js lights the dots); with a mouse, arrows beside the dots step through it.
 // Styles: services.css (imported here). Desktop layout: at the end of its CSS.
 // A tile is a box whose link (.svc-link) holds its title and line, and its ::after covers the whole tile, so a
@@ -18,25 +18,22 @@ import { fit } from '../../lib/fit';
 import { copy } from '../../lib/copy';
 import { linker } from '../../lib/i18n';
 const to = linker(Astro.currentLocale);
-const SLOTS = 3;
 const t = (await copy('home', Astro.currentLocale)).services;
 const TITLE = t.title;
 const MORE = t.more;
 const services = await getServices(Astro.currentLocale);
-// services.css lays out exactly three tall cards and three short tiles (a row of three each on tablet, three columns
-// beside a column of three on desktop), so a different count stops the build here instead of leaving a broken grid
-const featured = services.filter((s) => s.data.featured);
-if (featured.length !== 3)
+// services.css lays out exactly three tall cards and three short tiles, the last "All services" (a row of three each
+// on tablet, three columns beside a column of three on desktop), so a different count stops the build here instead
+// of leaving a broken grid
+const big = services.filter((s) => s.data.home === 'big');
+const small = services.filter((s) => s.data.home === 'small');
+if (big.length !== 3 || small.length !== 2)
   throw new Error(
-    `Home services: ${featured.length} services have "featured": true; the layout takes exactly 3 (src/content/services/*.json)`,
+    `Home services: ${big.length} "big" and ${small.length} "small" services; the layout takes exactly 3 and 2 (src/content/<language>/services/*.json, "home")`,
   );
-const tiles = [
-  ...featured.map((s) => ({ ...s, size: 'big' })),
-  ...services
-    .filter((s) => !s.data.featured)
-    .slice(1, SLOTS) // the first is in the hero's menu
-    .map((s) => ({ ...s, size: 'small' })),
-];
+// a hyphenated word ("Wi-Fi") kept on one line: a narrow card would otherwise break it after the hyphen
+const words = (title: string) => title.split(/(\S+-\S+)/).map((w, i) => [w, i % 2 === 1] as const);
+const tiles = [...big.map((s) => ({ ...s, size: 'big' })), ...small.map((s) => ({ ...s, size: 'small' }))];
 ---
 
 <section class="section section--band fold" id="services" aria-labelledby="services-title">
@@ -56,7 +53,8 @@ const tiles = [
           <span class="svc-icon"><Icon name={s.icon} /></span>
           <div class="svc-text">
             <a class="svc-link" href={to(`/services/${id}`)}
-              ><span class:list={['svc-title', fit(s.title)]}>{s.title}</span
+              ><span class:list={['svc-title', fit(s.title)]}
+                >{words(s.title).map(([w, keep]) => (keep ? <span class="svc-nobr">{w}</span> : w))}</span
               ><Pause /><span class="svc-line">{s.card}</span><span class="sr-only"> {t.view}</span></a
             >
           </div>

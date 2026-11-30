@@ -1,0 +1,51 @@
+{
+  "order": 5,
+  "title": "AI assistants",
+  "chip": "Build",
+  "tag": "Project",
+  "image": "ai",
+  "icon": "spark",
+  "home": "big",
+  "alt": "A desk with an AI assistant answering on screen from a stack of company files, the top one locked",
+  "lead": "Copilot or Gemini set up on your own files, with the right permissions, so the answers are useful and stay private.",
+  "card": "Copilot or Gemini, set up safely on your own files.",
+  "optionLabel": "AI assistants (Copilot or Gemini)",
+  "features": [
+    {
+      "title": "Set up and licensed",
+      "detail": "Copilot for Microsoft 365 or Gemini for Google Workspace"
+    },
+    {
+      "title": "Permissions first",
+      "detail": "It sees only what each person may open"
+    },
+    {
+      "title": "Team training",
+      "detail": "What to ask, and what to check before it goes out"
+    }
+  ],
+  "bestFor": "Teams that want AI help without leaking client files",
+  "page": {
+    "heading": "Useful answers, from your own files",
+    "body": [
+      "An AI assistant is only as safe as the files it can read. Before we switch it on, we check who can open what, and close shares that are wider than they should be.",
+      "Then we set up Copilot or Gemini on the accounts you already have, so people can ask questions, draft emails and sum up long threads from their own documents.",
+      "We run short sessions with your team on what it does well, where it gets things wrong, and what to check before anything goes to a client.",
+      "Every quarter we look at what people use it for and what it costs, and drop licences nobody needs."
+    ],
+    "faq": [
+      {
+        "q": "Will our files be used to train the AI?",
+        "a": "No. With business licences for Copilot or Gemini, your data stays in your own account and isn't used to train the public models."
+      },
+      {
+        "q": "Does everyone need a licence?",
+        "a": "No. Most offices start with the few people who write or read the most, then add others once it proves useful."
+      },
+      {
+        "q": "What if it gives a wrong answer?",
+        "a": "It can. We set it to show which files an answer came from, and show your team how to check them."
+      }
+    ]
+  }
+}

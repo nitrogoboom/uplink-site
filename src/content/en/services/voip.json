@@ -1,10 +1,11 @@
 {
-  "order": 5,
+  "order": 8,
   "title": "Phones & Teams calling",
   "chip": "Connect",
   "tag": "Project",
   "image": "voip",
   "icon": "phone",
+  "home": "small",
   "alt": "Desk with a Teams call on screen, a desk phone, a headset and a mobile",
   "lead": "Your business numbers on desk phones, laptops and mobiles. We set it up, move it and support it.",
   "card": "Your numbers on desk phones, laptops and mobiles.",

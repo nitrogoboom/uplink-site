@@ -43,7 +43,8 @@ const services = defineCollection({
     tag: z.string(), // second chip on the drawing ("Starts day one")
     image: drawing('', '-compact', '-card'), // drawing name in src/assets/img/ (NAME.svg, NAME-compact.svg, NAME-card.svg)
     icon, // <Icon> name for the short home tile (src/components/Icon.astro)
-    featured: z.boolean().optional(), // one of the three tall cards on the home page; the rest are short tiles
+    // where Home shows it: the hero's list (the monthly plan), a big card or a small tile in the section below
+    home: z.enum(['plan', 'big', 'small']),
     alt: z.string(),
     lead: z.string(),
     card: z.string(), // the short line on every card and menu entry

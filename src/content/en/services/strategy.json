@@ -1,10 +1,11 @@
 {
-  "order": 7,
+  "order": 4,
   "title": "IT strategy & planning",
   "chip": "Plan",
   "tag": "Quarterly",
   "image": "strategy",
   "icon": "chart",
+  "home": "plan",
   "alt": "Rising budget bars and a quarterly IT roadmap",
   "lead": "A yearly roadmap and budget, so tech spending is planned instead of a surprise.",
   "card": "A yearly roadmap and budget, reviewed every quarter.",

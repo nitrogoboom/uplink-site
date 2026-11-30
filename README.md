@@ -99,8 +99,8 @@ Every service and project is in the page's HTML in full. Every page reads and wo
 
 ## Add a service
 
-1. Copy a file in `src/content/en/services/` to `SLUG.json`. The slug becomes the address, `/services/SLUG`. The fields are typed in `src/content.config.ts`.
-2. Copy `tools/gen_voip.py` to `tools/gen_NAME.py` and change the scene. It writes `src/assets/img/NAME.svg`, `NAME-compact.svg`, and `NAME-card.svg`. Set `image` in the JSON to `NAME`.
+1. Copy a file in `src/content/en/services/` to `SLUG.json`. The slug becomes the address, `/services/SLUG`. The fields are typed in `src/content.config.ts`. `home` says where Home shows it: `plan` (the hero's list), `big` or `small` (the Services section, which takes exactly 3 big and 2 small).
+2. Copy `tools/gen_voip.py` to `tools/gen_NAME.py` and change the scene, and add `NAME` to `SCENES` in `tools/regen.py`. It writes `src/assets/img/NAME.svg`, `NAME-compact.svg`, and `NAME-card.svg`. Set `image` in the JSON to `NAME`.
 3. Run the generator and its checks ([Check a drawing](docs/drawing-tools.md#check-a-drawing)).
 4. Run `npm run build`.
 
