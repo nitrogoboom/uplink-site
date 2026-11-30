@@ -15,6 +15,7 @@ One file in `pages/[...locale]/` per address, built once per language (English a
 | `privacy.astro`, `accessibility.astro` | | `content/en/*.md` through `components/TextPage.astro` |
 | `soon.astro`; `pages/404.astro`, `pages/[locale]/404.astro` | `/soon`, missing addresses | inline; `components/NotFound.astro` |
 | `sitemap.xml.ts`, `robots.txt.ts`, `llms.txt.ts`, `version.txt.ts`, `.well-known/security.txt.ts` (in `pages/`) | those files | from `lib/site.ts` and the collections; `version.txt` is the build's commit; `llms.txt` tells AI tools what the site is and lists its pages |
+| `[...twin].md.ts`, `AGENTS.md.ts`, `.well-known/ard.json.ts`, `skills/book-checkup/SKILL.md.ts` (in `pages/`) | `/index.md`, `/services.md` …, `/AGENTS.md`, `/.well-known/ard.json`, the skill | from `lib/agents.ts`: each indexable page as Markdown (linked from its `<head>`), notes for AI tools, and the one skill the ARD manifest lists; words in `copy/agents.yaml`; English only |
 
 `layouts/Base.astro` is the shared head, header, footer, phone tab bar, pop-ups and toasts. Props: `title`, `description`, `page` (current tab), `path`, `robots`, `ogType`, `type` (schema.org), `ldPage`, `ldGraph`, `footer` (`false` on the 404). `PAGES` in `lib/site.ts` lists each static page's address; its name is `pages` in `ui.yaml` (`pageName('NAME')`), its title and description come from `pageMeta('NAME')`.
 

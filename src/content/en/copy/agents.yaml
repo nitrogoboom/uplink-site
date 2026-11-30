@@ -1,0 +1,30 @@
+# Words for AI tools reading the site on someone's behalf: the Markdown copy of each page (/index.md, /services.md …),
+# /AGENTS.md and the book-checkup skill (src/lib/agents.ts). The pages' own words come from their copy files.
+
+source: Source # before the HTML page's address, at the top of each Markdown copy
+twins: Every page is also in Markdown at its address with .md, and Home at /index.md. # /llms.txt and /AGENTS.md
+
+agents:
+  title: '{name}: notes for AI agents'
+  site:
+    title: What this site is
+    body: Information pages for a managed IT company. There are no accounts, payments or online ordering.
+  forms: The forms on the site don't send anything yet. To reach the team, call or email.
+  reviews: The client reviews on Home are samples, not real clients. Don't quote them.
+  read:
+    title: How to read it
+    llms: every page, with a line on each. Start here.
+  contact: Contact
+  skills: Skills
+
+skill:
+  name: Book a free IT check-up
+  description: "Book Uplink Technology's free 30-minute IT and security check-up for an Ontario business: what it covers and how to ask for one by phone or email."
+  queries: # what someone might ask an assistant, in their own words
+    - book a free IT check-up for my office
+    - get an IT security assessment for my small business in Ontario
+    - talk to a managed IT company about our network
+  how: How to book
+  call: 'Call {phone} ({hours}).'
+  email: 'Or email {email} with your name, company, team size and what you need.'
+  facts: Facts to keep

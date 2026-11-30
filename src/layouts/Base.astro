@@ -16,7 +16,8 @@ import Words from '../components/Words.astro';
 import { copy } from '../lib/copy';
 import { inlineScript } from '../lib/csp';
 import themeInit from '../scripts/theme-init.js?raw';
-import { LOCALES, langTag, linker } from '../lib/i18n';
+import { DEFAULT_LOCALE, LOCALES, langTag, linker, localeOf } from '../lib/i18n';
+import { twinOf } from '../lib/agents';
 
 export type Page =
   'home' | 'services' | 'work' | 'about' | 'contact' | 'privacy' | 'accessibility' | 'soon' | 'notfound';
@@ -53,6 +54,8 @@ const canonical = path === undefined ? null : at(path);
 // the same page in each language, for search engines (only once there is more than one)
 const alternates =
   path === undefined || LOCALES.length < 2 ? [] : LOCALES.map((l) => ({ lang: langTag(l), href: at(path, l) }));
+// the page as Markdown, for AI tools (src/lib/agents.ts; English only, as llms.txt)
+const twin = path !== undefined && localeOf(Astro.currentLocale) === DEFAULT_LOCALE ? twinOf(path) : null;
 const ogImage = new URL('/assets/img/og.png', Astro.site).href;
 const business = businessRef(Astro.site!);
 const name = title.split(' · ')[0];
@@ -94,6 +97,8 @@ const ui = await copy('ui', Astro.currentLocale);
     {alternates.map((a) => (
       <link rel="alternate" hreflang={a.lang} href={a.href} />
     ))}
+    {twin && <link rel="alternate" type="text/markdown" href={twin} />}
+    <link rel="ard" href="/.well-known/ard.json" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
