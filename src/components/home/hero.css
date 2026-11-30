@@ -36,8 +36,8 @@
   align-items: stretch;
   gap: var(--sp-2);
 }
-/* the top tabs (tablet, desktop) and bottom bar (phone) already hold these
-   links, so the menu shows only on desktops tall enough for it (end of file) */
+/* the top tabs (tablet) already hold these links, so the menu shows only on phones (under the picture, below)
+   and on desktops tall enough for it (end of file) */
 .hero-menu .hero-services {
   display: none;
 }
@@ -214,6 +214,7 @@
     top: var(--crop-y);
     left: var(--crop-x);
     width: var(--crop-w);
+    max-width: none; /* wider than its box on purpose: the box cuts it (base.css caps every svg at 100%) */
     height: var(--crop-h);
   }
   .hl > .hl-leaders,
@@ -227,7 +228,7 @@
     left: var(--cap-edge);
     align-items: start;
     gap: var(--cap-gap);
-    max-width: calc(100% - 2 * var(--cap-edge));
+    max-width: 62%; /* wraps before the cloud, in the top right */
     padding: 0;
     translate: none;
     font-size: var(--cap-sub);
@@ -482,6 +483,34 @@
   }
   .hero-top .eyebrow {
     display: none;
+  }
+  /* the picture under the button, then the monthly plan's links as on desktop (titles, an arrow each); the news
+     cards wait for a wider screen. The menu's parts join the grid so the picture can come between them. */
+  .hero-menu {
+    display: contents;
+  }
+  .hero-grid {
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+  .hero-art {
+    order: 1;
+  }
+  .hero-menu .hero-services {
+    display: block;
+    order: 2;
+  }
+  .hero-menu .menu {
+    margin-inline: calc(-1 * var(--sp-3));
+  }
+  .mi-sub,
+  .hero-dock {
+    display: none;
+  }
+  .mi-title {
+    font-size: var(--fs-5);
+  }
+  .mi-go {
+    opacity: 1;
   }
 }
 
