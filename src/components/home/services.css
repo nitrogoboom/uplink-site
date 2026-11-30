@@ -55,7 +55,7 @@
   gap: var(--sp-2);
   padding: var(--sp-5);
 } /* the tile's width: the title's column (container, layout.css) */
-/* the tile's link: its chip, title and line, laid out as the text column was; its ::after covers the whole tile, so a
+/* the tile's link: its title and line, laid out as the text column was; its ::after covers the whole tile, so a
    click or tap anywhere on it opens the service (Services.astro) */
 .svc-link {
   display: flex;
@@ -87,9 +87,6 @@
     outline: 2px solid var(--c-accent-text);
     outline-offset: -3px;
   }
-}
-.svc-text .chip {
-  align-self: center;
 }
 /* the title fits its column as a heading does (base.css): class fit (lib/fit.js) for a long word ("Cybersecurity" at
    200% zoom), --fit-short for the rest. A word still too long breaks rather than being cut */
@@ -164,9 +161,6 @@
   }
   .svc-small .svc-text {
     padding: var(--sp-3) var(--sp-5) var(--sp-5);
-  }
-  .svc-small .svc-text .chip {
-    display: none;
   }
   .svc-small .svc-title {
     font-size: min(var(--fs-5), var(--fit));

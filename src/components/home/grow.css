@@ -430,7 +430,9 @@
     grid-column: 2;
     align-self: center;
   }
-  .grow-nav {
+  /* the step list names the open place, so the picture's corner label would say it twice */
+  .grow-nav,
+  .grow-place {
     display: none;
   }
   /* the picture a share of the screen: a fold's room less a step, so the page shows round it, and no wider than

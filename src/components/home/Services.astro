@@ -4,10 +4,10 @@
 // featured (Cloud workspace) is in the hero's menu instead (Hero.astro), so the short tiles start after it. Phones get
 // the same cards in one swipe row (home.js lights the dots); with a mouse, arrows beside the dots step through it.
 // Styles: services.css (imported here). Desktop layout: at the end of its CSS.
-// A tile is a box whose link (.svc-link) holds its chip, title and line, and its ::after covers the whole tile, so a
-// click anywhere opens it (as the project cards do). The link reads "Support. Managed help desk. Real people… View
-// service": the chip and "View service" are heard too, so the name starts with the word the eye reads first and voice
-// control finds it; the "View service" bar is its picture (aria-hidden). A card's features are on its
+// A tile is a box whose link (.svc-link) holds its title and line, and its ::after covers the whole tile, so a
+// click anywhere opens it (as the project cards do). The link reads "Managed help desk. Real people… View service":
+// the name starts with the word the eye reads first, so voice control finds it; the "View service" bar is its
+// picture (aria-hidden). A card's features are on its
 // own page only.
 import Drawing from '../Drawing.astro';
 import Icon from '../Icon.astro';
@@ -43,7 +43,6 @@ const tiles = [
   <div class="container svc-wrap">
     <div class="section-head section-head--split">
       <div>
-        <p class="eyebrow">{t.eyebrow}</p>
         <h2 id="services-title" class={fit(TITLE)}>{TITLE}</h2>
       </div>
       <a class="link-arrow" href={to('/services')}>{t.seeAll}<Icon name="arrow" /></a>
@@ -57,7 +56,7 @@ const tiles = [
           <span class="svc-icon"><Icon name={s.icon} /></span>
           <div class="svc-text">
             <a class="svc-link" href={to(`/services/${id}`)}
-              ><span class="chip">{s.chip}<Pause /></span><span class:list={['svc-title', fit(s.title)]}>{s.title}</span
+              ><span class:list={['svc-title', fit(s.title)]}>{s.title}</span
               ><Pause /><span class="svc-line">{s.card}</span><span class="sr-only"> {t.view}</span></a
             >
           </div>

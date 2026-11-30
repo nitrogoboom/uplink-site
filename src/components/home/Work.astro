@@ -17,7 +17,6 @@ const t = (await copy('home', Astro.currentLocale)).work;
   <div class="container work-wrap">
     <div class="section-head section-head--split">
       <div>
-        <p class="eyebrow">{t.eyebrow}</p>
         <h2 id="work-title">{t.title}</h2>
       </div>
       <a class="link-arrow" href={to('/work')}>{t.seeAll}<Icon name="arrow" /></a>

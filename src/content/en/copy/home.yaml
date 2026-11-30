@@ -76,7 +76,6 @@ cloud:
       detail: MFA on for every user
 
 services:
-  eyebrow: What we run
   title: Everything your office runs on
   seeAll: See all services
   list: Services # the row's name
@@ -88,7 +87,6 @@ services:
   swipe: Swipe
 
 grow:
-  eyebrow: Built to scale
   title: We grow with you
   lead: As your team spreads out, here's what to watch, and what we take care of.
   steps: Where your people work # the step list's and the dots' name
@@ -103,7 +101,6 @@ grow:
   handle: We handle
 
 work:
-  eyebrow: Our work
   title: Setups we built and still run
   seeAll: See all work
 
